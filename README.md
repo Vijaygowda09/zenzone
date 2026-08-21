@@ -838,7 +838,7 @@ ZenZone is built with mental health ethics and privacy as core principles:
 
 - **GitHub Issues**: [Report bugs or request features](https://github.com/Vijaygowda09/zenzone/issues)
 - **Discussions**: [Ask questions and share ideas](https://github.com/Vijaygowda09/zenzone/discussions)
-- **Email**: vijaygowda09@example.com
+- **Email**: csvijay@gmail.com
 
 ### 📚 Documentation
 
@@ -846,9 +846,6 @@ ZenZone is built with mental health ethics and privacy as core principles:
 - **User Guide**: Coming soon
 - **FAQ**: Check GitHub Wiki
 
-## 📄 License
-
-This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.
 
 ### Key Points
 - ✅ Free to use, modify, and distribute
